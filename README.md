@@ -9,4 +9,4 @@ That Very Same Imperfect Developer
 
 - 📫 How to reach me: rwframe@hotmail.com
 - ✨ Pronouns: he/him
-- ⚡ Fun fact: A big fan of hearty meals
+- ⚡ Fun fact: A big fan of hearty meals and anime girls
