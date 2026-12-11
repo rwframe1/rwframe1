@@ -7,6 +7,6 @@ That Very Same Imperfect Developer
 
 </div>
 
+- ✨ Currently working on my game engine
 - 📫 How to reach me: rwframe@hotmail.com
-- ✨ Pronouns: he/him
 - ⚡ Fun fact: A big fan of hearty meals and anime girls
